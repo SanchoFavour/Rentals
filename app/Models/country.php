@@ -12,6 +12,8 @@ class country extends Model
     use CrudTrait;
 
     protected $fillable = [
-        'name',
+       'id',
+       'name',
+
     ];
 }
